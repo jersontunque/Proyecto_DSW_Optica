@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Proyecto_DSW_Optica")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ef66c117e45677d97244d57c075281e718cf1cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1cd3ebe01d09343c06fa81b9dc9d4a93596ac10")]
 [assembly: System.Reflection.AssemblyProductAttribute("Proyecto_DSW_Optica")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Proyecto_DSW_Optica")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
