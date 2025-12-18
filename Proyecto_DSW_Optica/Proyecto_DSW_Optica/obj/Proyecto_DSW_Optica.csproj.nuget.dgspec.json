@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jerso\\OneDrive\\Desktop\\Cibertec_cursos\\D_ servicios Web\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj": {}
+    "C:\\Users\\USER\\source\\repos\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jerso\\OneDrive\\Desktop\\Cibertec_cursos\\D_ servicios Web\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj": {
+    "C:\\Users\\USER\\source\\repos\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jerso\\OneDrive\\Desktop\\Cibertec_cursos\\D_ servicios Web\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj",
+        "projectUniqueName": "C:\\Users\\USER\\source\\repos\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj",
         "projectName": "Proyecto_DSW_Optica",
-        "projectPath": "C:\\Users\\jerso\\OneDrive\\Desktop\\Cibertec_cursos\\D_ servicios Web\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj",
-        "packagesPath": "C:\\Users\\jerso\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jerso\\OneDrive\\Desktop\\Cibertec_cursos\\D_ servicios Web\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\obj\\",
+        "projectPath": "C:\\Users\\USER\\source\\repos\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\USER\\source\\repos\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\Proyecto_DSW_Optica\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\jerso\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -68,7 +69,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
